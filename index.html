@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bases de datos para programación web: SQL, CRUD y PHP con MySQL, con ejemplos interactivos.">
+<title>Bases de datos para programación web</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="hero">
+  <nav class="nav">
+    <span class="logo">SELECT * FROM saber;</span>
+    <button id="themeBtn" class="pill" type="button">Modo oscuro</button>
+  </nav>
+  <div class="hero-body">
+    <p class="chip">Curso actualizado 2027 en adelante</p>
+    <h1>Bases de datos para <span>programación web</span></h1>
+    <p class="lead">De los conceptos esenciales a SQL, CRUD y la conexión con PHP y MySQL, con prácticas interactivas que puedes probar aquí mismo.</p>
+    <p class="teacher">Docente: <strong>Ing. de Software Andrés Felipe Osorio Quintero</strong></p>
+    <a class="btn" href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener">Visita mis cursos completos en YouTube</a>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="tools">
+    <input id="search" type="search" placeholder="Buscar tema (ejemplo: INSERT, LIKE, mysqli)" aria-label="Buscar tema">
+    <button id="expandAll" class="btn small" type="button">Expandir todo</button>
+    <button id="collapseAll" class="btn small ghost" type="button">Contraer todo</button>
+  </div>
+  <section id="modules" aria-label="Módulos del curso"></section>
+  <p id="empty" class="empty" hidden>No hay temas que coincidan con tu búsqueda.</p>
+</main>
+<footer>
+  <p>Creado por <strong>Andrés Felipe Osorio Quintero</strong>, Ingeniero de Software</p>
+  <a class="btn small" href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener">YouTube @TecnicosUdeCaldas</a>
+</footer>
+<button id="topBtn" class="topbtn" type="button" aria-label="Volver arriba">&uarr;</button>
+<script src="script.js"></script>
+</body>
+</html>
